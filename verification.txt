@@ -1,0 +1,4 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+'A277056.A277056_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+SHA256 A277056.lean: 86CE99D4F4934F9B3BC9BE0E06CCE043B6CA777448A307402CDDFA8CF2105498

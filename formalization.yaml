@@ -1,0 +1,31 @@
+version: "v0.4"
+project:
+  name: "A277056: even bases"
+  authors: ["Zhao CT", "ChatGPT(Codex)"]
+  license: "Paper: CC BY 4.0; no separate software license specified"
+sources:
+  - title: "The Least Multiplier Making All Sufficiently Long Repunits Pandigital in Even Bases"
+    id: "https://projectdiderot.com/papers/87b59505-017e-4409-ad31-a10ff60dd0c4"
+    location: "Theorem 1"
+    relationship: formalizes
+    type: article
+  - title: "OEIS A277056"
+    id: "https://oeis.org/A277056"
+    relationship: background
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      prompting_notes: "Zhao CT requested the proof and formalization. ChatGPT developed the proof and ran Lean."
+status:
+  scope: "Even bases b = 2m, m >= 3"
+  sorry_count: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: A277056.A277056_even
+      file: A277056.lean
+review:
+  status: agent-reviewed
+  notes: "Lean 4.27.0 checked the source. No claim of independent human review."
+fidelity:
+  divergences: "The upper proof takes N=m. The comparator version explicitly states the bound for every L >= m."
